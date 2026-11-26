@@ -2,25 +2,20 @@
 layout: about
 title: about
 permalink: /
-subtitle: #<a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
+subtitle: PhD candidate, Queen Mary University of London (IGGI). Available from April 2027.
 
 profile:
   align: left
-  image: headshot.jpg
+  image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  more_info: #>
-    #<p>555 your office number</p>
-    #<p>123 your address street</p>
-    #<p>Your City, State 12345</p>
+  more_info:
 
-#news: true # includes a list of news items
-#latest_posts: true # includes a list of the newest posts
-#selected_papers: true # includes a list of papers marked as "selected={true}"
-#social: true # includes social icons at the bottom of the page
+selected_papers: true # includes a list of papers marked as "selected={true}"
+social: true # includes social icons at the bottom of the page
 ---
 
-I am an AI researcher with a history as a software developer and freelancer. I am currently pursuing my PhD at the Queen Mary University of London. I am conducting my PhD in collaboration with [Creative Assembly](https://www.creative-assembly.com/) and the [EPSRC Centre for Doctoral Training in Intelligent Games and Game Intelligence (IGGI)](https://www.iggi-phd.org/).
+I build and evaluate LLM agents for complex games, from a [NetHack agent](/netplay/) to an [on-device assistant inside Total War](/projects/total-war-assistant/), backed by 3 years as a professional software engineer. I am looking for research engineer or scientist roles on agents, RL environments and evaluation.
 
-I am fascinated by the idea of fully autonomous AI that continuously acquires new knowledge and skills as it interacts with its environment. While I am interested in many topics, my research currently focuses on creating AI for games using reinforcement learning, and large language models. 
+My PhD at Queen Mary University of London, co-funded by [Creative Assembly](https://www.creative-assembly.com/) through the [IGGI](https://www.iggi-phd.org/) doctoral programme, studies zero-shot LLM agents in long-horizon games. During a 12-month internship at Creative Assembly I was the main contributor on Creative Assembly's side to a [joint R&D project with NVIDIA](https://www.youtube.com/watch?v=X2Bw30BvrHo), now featured on NVIDIA's [ACE for Games](https://developer.nvidia.com/ace-for-games) page. I currently run [frontier coding agents in NetHack and Caves of Qud](/projects/frontier-agents/) in a sandboxed evaluation harness.
 
-For my PhD, with support from Creative Assembly, I am researching how to use large language models to test games and create zero-shot game agents. My most recent research has used GPT-4 to create [NetPlay](https://github.com/CommanderCero/NetPlay), the first LLM-powered zero-shot agent for the extremely challenging roguelike NetHack.
+[CV (PDF)](/assets/pdf/cv.pdf) · [GitHub](https://github.com/CommanderCero) · [LinkedIn](https://www.linkedin.com/in/dominik-jeurissen/) · [dominikjeurissen@gmail.com](mailto:dominikjeurissen@gmail.com)

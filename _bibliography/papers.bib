@@ -1,59 +1,94 @@
-@INPROCEEDINGS{netplay,
-  author={Jeurissen, Dominik and Perez-Liebana, Diego and Gow, Jeremy and Cakmak, Duygu and Kwan, James},
-  booktitle={2024 IEEE Conference on Games (CoG)}, 
-  title={Playing NetHack with LLMs: Potential \& Limitations as Zero-Shot Agents}, 
-  year={2024},
-  volume={},
-  number={},
-  pages={1-8},
-  doi={10.1109/CoG60054.2024.10645630},
-  abbr={CoG},
+% Keep in sync with the CV bibliography (job_search/cv/publications.bib).
+% al-folio fields: abbr (venue badge), selected (also shown on the about page),
+% html / code / arxiv / website (buttons), note (shown under the venue).
+
+@inproceedings{cog_on_device_agent,
+  title     = {A Game-Integrated On-Device Gaming Assistant},
+  author    = {Jeurissen, Dominik and Lee, Ji-Eun and Rangan, Ram and Çakmak, Duygu},
+  booktitle = {2026 IEEE Conference on Games (CoG)},
+  year      = {2026},
+  pages     = {1--4},
+  doi       = {10.1109/CoG67430.2026.11778793},
+  html      = {https://ieeexplore.ieee.org/abstract/document/11778793},
+  website   = {/projects/total-war-assistant/},
+  abbr      = {CoG},
+  selected  = {true}
+}
+
+@inproceedings{sasso2025foundation,
+  title     = {Foundation Models as World Models: A Foundational Study in Text-Based GridWorlds},
+  author    = {Sasso, Remo and Conserva, Michelangelo and Jeurissen, Dominik and Rauber, Paulo},
+  booktitle = {Workshop on the Foundations of Reasoning in Language Models (FoRLM), NeurIPS 2025},
+  year      = {2025},
+  arxiv     = {2509.15915},
+  eprint    = {2509.15915},
+  abbr      = {NeurIPS-W}
+}
+
+@inproceedings{netplay,
+  title     = {Playing NetHack with LLMs: Potential \& Limitations as Zero-Shot Agents},
+  author    = {Jeurissen, Dominik and Perez-Liebana, Diego and Gow, Jeremy and Çakmak, Duygu and Kwan, James},
+  booktitle = {2024 IEEE Conference on Games (CoG)},
+  year      = {2024},
+  pages     = {1--8},
+  doi       = {10.1109/CoG60054.2024.10645630},
+  html      = {https://ieeexplore.ieee.org/document/10645630},
+  arxiv     = {2403.00690},
+  code      = {https://github.com/CommanderCero/NetPlay},
+  website   = {/netplay/},
+  abbr      = {CoG},
+  selected  = {true}
+}
+
+@inproceedings{pytag,
+  title     = {PyTAG: Challenges and Opportunities for Reinforcement Learning in Tabletop Games},
+  author    = {Balla, Martin and Long, George E. M. and Jeurissen, Dominik and Goodman, James and Gaina, Raluca D. and Perez-Liebana, Diego},
+  booktitle = {2023 IEEE Conference on Games (CoG)},
+  year      = {2023},
+  doi       = {10.1109/CoG57401.2023.10333223},
+  html      = {https://doi.org/10.1109/CoG57401.2023.10333223},
+  abbr      = {CoG}
+}
+
+@inproceedings{subgoalDiscovery,
+  title     = {Automatic Goal Discovery in Subgoal Monte Carlo Tree Search},
+  author    = {Jeurissen, Dominik and Winands, Mark H. M. and Sironi, Chiara F. and Perez-Liebana, Diego},
+  booktitle = {2021 IEEE Conference on Games (CoG)},
+  year      = {2021},
+  pages     = {1--4},
+  doi       = {10.1109/CoG52621.2021.9619069},
+  html      = {https://doi.org/10.1109/CoG52621.2021.9619069},
+  abbr      = {CoG}
+}
+
+@inproceedings{portfolioOptimization,
+  title     = {Portfolio Search and Optimization for General Strategy Game-Playing},
+  author    = {Dockhorn, Alexander and Hurtado-Grueso, Jorge and Jeurissen, Dominik and Xu, Linjie and Perez-Liebana, Diego},
+  booktitle = {2021 IEEE Congress on Evolutionary Computation (CEC)},
+  year      = {2021},
+  pages     = {2085--2092},
+  doi       = {10.1109/CEC45853.2021.9504824},
+  html      = {https://doi.org/10.1109/CEC45853.2021.9504824},
+  note      = {Best Paper Runner-Up},
+  abbr      = {CEC}
+}
+
+@inproceedings{diversePlayStyles,
+  title     = {Generating Diverse and Competitive Play-Styles for Strategy Games},
+  author    = {Perez-Liebana, Diego and Guerrero-Romero, Cristina and Dockhorn, Alexander and Xu, Linjie and Hurtado, Jorge and Jeurissen, Dominik},
+  booktitle = {2021 IEEE Conference on Games (CoG)},
+  year      = {2021},
+  pages     = {1--8},
+  doi       = {10.1109/CoG52621.2021.9619094},
+  html      = {https://doi.org/10.1109/CoG52621.2021.9619094},
+  abbr      = {CoG}
 }
 
 @inproceedings{strategaAIIDE,
-    author= {Dockhorn, Alexander and Grueso, Jorge Hurtado and Jeurissen, Dominik and Liebana, Diego Perez},
-    title= {{STRATEGA: A General Strategy Games Framework}},
-    year= {2020},
-    booktitle= {{AIIDE-20 Workshop on Artificial Intelligence for Strategy Games}},
-    abstract= {Strategy games are complex environments often used in AIresearch to evaluate new algorithms. Despite the commonalities of most strategy games, often research is focused on one game only, which may lead to bias or overfitting to a particular environment. In this paper, we motivate and present STRATEGA - a general strategy games framework for playing n-player turn-based and real-time strategy games. The platform currently implements turn-based games, which can be configured via YAML-files. It exposes an API with access to a forward model to facilitate research on statistical forward planning agents. The framework and agents can log information during games for analysing and debugging algorithms. We also present some sample rule-based agents, as well as search-based agents like Monte Carlo Tree Search and Rolling Horizon Evolution, and quantitatively analyse their performance to demonstrate the use of the framework. Results, although purely illustrative, show the known problems that traditional search-based agents have when dealing with high branching factors in these games.},
-    abbr={AIIDE}
-}
-
-@INPROCEEDINGS{diversePlayStyles,
-    author={Perez-Liebana, Diego and Guerrero-Romero, Cristina and Dockhorn, Alexander and Xu, Linjie and Hurtado, Jorge and Jeurissen, Dominik},
-    booktitle={2021 IEEE Conference on Games (CoG)}, 
-    title={Generating Diverse and Competitive Play-Styles for Strategy Games}, 
-    year={2021},
-    volume={},
-    number={},
-    pages={1-8},
-    keywords={Training;Monte Carlo methods;Conferences;Decision making;Games;Planning;Task analysis},
-    doi={10.1109/CoG52621.2021.9619094},
-    abbr={CoG},
-}
-
-@INPROCEEDINGS{portfolioOptimization,
-    author={Dockhorn, Alexander and Hurtado-Grueso, Jorge and Jeurissen, Dominik and Xu, Linjie and Perez-Liebana, Diego},
-    booktitle={2021 IEEE Congress on Evolutionary Computation (CEC)}, 
-    title={Portfolio Search and Optimization for General Strategy Game-Playing}, 
-    year={2021},
-    volume={},
-    number={},
-    pages={2085-2092},
-    keywords={Economics;Optimization methods;Evolutionary computation;Games;Space exploration;Task analysis;Portfolios;Portfolio Methods;General Strategy Game-playing;Stratega;N-Tuple Bandit Evolutionary Algorithm},
-    doi={10.1109/CEC45853.2021.9504824},
-    abbr={CEC},
-}
-
-@INPROCEEDINGS{subgoalDiscovery,
-  author={Jeurissen, Dominik and Winands, Mark H.M. and Sironi, Chiara F. and Perez-Liebana, Diego},
-  booktitle={2021 IEEE Conference on Games (CoG)}, 
-  title={Automatic Goal Discovery in Subgoal Monte Carlo Tree Search}, 
-  year={2021},
-  volume={},
-  number={},
-  pages={1-4},
-  keywords={Monte Carlo methods;Heuristic algorithms;Conferences;Games;Search problems;Real-time systems},
-  doi={10.1109/CoG52621.2021.9619069},
-  abbr={CoG},
+  title     = {Stratega -- A General Strategy Games Framework},
+  author    = {Dockhorn, Alexander and Hurtado-Grueso, Jorge and Jeurissen, Dominik and Perez-Liebana, Diego},
+  booktitle = {AIIDE-20 Workshop on Artificial Intelligence for Strategy Games},
+  year      = {2020},
+  abstract  = {Strategy games are complex environments often used in AI research to evaluate new algorithms. Despite the commonalities of most strategy games, often research is focused on one game only, which may lead to bias or overfitting to a particular environment. In this paper, we motivate and present STRATEGA - a general strategy games framework for playing n-player turn-based and real-time strategy games. The platform currently implements turn-based games, which can be configured via YAML-files. It exposes an API with access to a forward model to facilitate research on statistical forward planning agents. The framework and agents can log information during games for analysing and debugging algorithms. We also present some sample rule-based agents, as well as search-based agents like Monte Carlo Tree Search and Rolling Horizon Evolution, and quantitatively analyse their performance to demonstrate the use of the framework. Results, although purely illustrative, show the known problems that traditional search-based agents have when dealing with high branching factors in these games.},
+  abbr      = {AIIDE}
 }
