@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://commandercero.github.io/sitemap.xml
+Sitemap: https://dominikjeurissen.com/sitemap.xml
