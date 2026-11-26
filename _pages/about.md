@@ -18,6 +18,4 @@ I build and evaluate LLM agents for complex games, from a [NetHack agent](/netpl
 
 My PhD at Queen Mary University of London, co-funded by [Creative Assembly](https://www.creative-assembly.com/) through the [IGGI](https://www.iggi-phd.org/) doctoral programme, studies zero-shot LLM agents in long-horizon games. During a 12-month internship at Creative Assembly I was the main contributor on Creative Assembly's side to a joint R&D project with NVIDIA. I currently run [frontier coding agents in NetHack and Caves of Qud](/projects/frontier-agents/) in a sandboxed evaluation harness.
 
-**Availability:** from April 2027 · German citizen · eligible for the UK Graduate visa
-
 [CV (PDF)](/assets/pdf/cv.pdf) · [GitHub](https://github.com/CommanderCero) · [LinkedIn](https://www.linkedin.com/in/dominik-jeurissen/) · [dominikjeurissen@gmail.com](mailto:dominikjeurissen@gmail.com)

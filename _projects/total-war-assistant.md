@@ -5,7 +5,8 @@ description: An agentic LLM assistant integrated into the Total War engine (IEEE
 importance: 2
 ---
 
-<!-- MEDIA PLACEHOLDER: a short GIF/video of the assistant answering a question in-game would go here, only if cleared by Creative Assembly. -->
+{% include video.liquid path="https://www.youtube.com/embed/X2Bw30BvrHo" class="img-fluid rounded z-depth-1" %}
+<div class="caption">NVIDIA ACE developer deep dive: <a href="https://www.youtube.com/watch?v=X2Bw30BvrHo">Building an AI Assistant for Total War: PHARAOH</a>. The advisor is also featured on NVIDIA's <a href="https://developer.nvidia.com/ace-for-games">ACE for Games</a> page.</div>
 
 **Paper:** D. Jeurissen, J.-E. Lee, R. Rangan, D. Çakmak. *A Game-Integrated On-Device Gaming Assistant.* IEEE Conference on Games (CoG) 2026. [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11778793) · doi:[10.1109/CoG67430.2026.11778793](https://doi.org/10.1109/CoG67430.2026.11778793)
 
