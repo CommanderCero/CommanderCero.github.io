@@ -1,6 +1,2 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
-
-"PhysRev":
-  url: https://journals.aps.org/
+# Venue badge links/colours keyed by bib "abbr". Empty for now: badges render plain.
+{}
