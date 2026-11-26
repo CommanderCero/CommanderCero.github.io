@@ -7,7 +7,7 @@ importance: 3
 
 <!-- MEDIA PLACEHOLDER: a short clip of an agent campaign (e.g. a ttyrec replay or Caves of Qud session) would go here. -->
 
-*Work in progress (PhD thesis, Chapter 4). Results are forthcoming and not reported here yet.*
+_Work in progress (PhD thesis, Chapter 4). Results are forthcoming and not reported here yet._
 
 Frontier coding agents have been reported to play NetHack with a harness they write themselves. Such one-off runs are hard to interpret: did the agent succeed because of game knowledge it memorised, because it could search the web, because of its harness, or something else?
 
@@ -19,6 +19,7 @@ To answer this in a controlled way, I built a reproducible evaluation setup:
 - **Full logging and budgets:** time-aligned logs, environment snapshots and a fixed token budget per campaign.
 
 {% include figure.liquid loading="eager" path="assets/img/projects/frontier-agents-setup.png" alt="Experiment setup: an orchestrator drives an agent container inside a Docker sandbox; the agent reaches the game over SSH (NetHack) or TCP (Caves of Qud via a forwarder) and the internet only through a logging relay; all logs are aligned in time." class="img-fluid rounded z-depth-1" zoomable=true %}
+
 <div class="caption">Experiment setup. The orchestrator starts each campaign with a closed-book or open-book prompt, sends "continue" whenever the agent stops, and ends the campaign at its token budget. The agent can reach only the game and a relay; the relay logs all model traffic and forwards web search only in open-book campaigns. The timeline on the right is an illustrative example.</div>
 
 ### Design

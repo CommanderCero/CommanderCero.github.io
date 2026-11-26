@@ -8,7 +8,7 @@ importance: 2
 <iframe src="https://www.youtube.com/embed/X2Bw30BvrHo" title="Building an AI Assistant for Total War: PHARAOH" class="rounded z-depth-1" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 <div class="caption">NVIDIA ACE developer deep dive: <a href="https://www.youtube.com/watch?v=X2Bw30BvrHo">Building an AI Assistant for Total War: PHARAOH</a>. The advisor is also featured on NVIDIA's <a href="https://developer.nvidia.com/ace-for-games">ACE for Games</a> page.</div>
 
-**Paper:** D. Jeurissen, J.-E. Lee, R. Rangan, D. Çakmak. *A Game-Integrated On-Device Gaming Assistant.* IEEE Conference on Games (CoG) 2026. [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11778793) · doi:[10.1109/CoG67430.2026.11778793](https://doi.org/10.1109/CoG67430.2026.11778793)
+**Paper:** D. Jeurissen, J.-E. Lee, R. Rangan, D. Çakmak. _A Game-Integrated On-Device Gaming Assistant._ IEEE Conference on Games (CoG) 2026. [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11778793) · doi:[10.1109/CoG67430.2026.11778793](https://doi.org/10.1109/CoG67430.2026.11778793)
 
 This page summarises what the public paper describes. It came out of my 12-month internship at Creative Assembly, where I was the main contributor on Creative Assembly's side to a joint R&D project with NVIDIA. My own parts were the game-data pipeline (turning the game's database into the documents retrieval runs on), the initial RAG prototypes, and co-developing the C++ integration into the Total War engine. The assistant's design and evaluation were team work.
 
@@ -18,9 +18,10 @@ Strategy games have steep learning curves. Static onboarding is expensive to kee
 
 ### What we built
 
-An on-device game assistant for the turn-based part of *Total War: Pharaoh*. It reads game state directly from the engine, draws on developer-authored documentation and game data, and runs locally next to the game to keep query costs low.
+An on-device game assistant for the turn-based part of _Total War: Pharaoh_. It reads game state directly from the engine, draws on developer-authored documentation and game data, and runs locally next to the game to keep query costs low.
 
 {% include figure.liquid loading="eager" path="assets/img/projects/total-war-assistant-architecture.png" alt="Architecture diagram: offline, the Total War database is preprocessed into RAG documents indexed for semantic, lexical and graph-expanded retrieval; online, an agent loop answers the user's query by calling a knowledge-retrieval tool and a game-state retrieval tool." class="img-fluid rounded z-depth-1" zoomable=true %}
+
 <div class="caption">Architecture of the on-device gaming assistant. Offline, the game database is turned into retrieval documents; online, the agent loop answers a query using knowledge and game-state retrieval tools.</div>
 
 - **Agent loop:** a small on-device LLM (Qwen3-8B, Q4_K_M quantisation) plans tool calls, reads the results and refines its answer until it is done or hits an iteration bound. It is told to refuse when the retrieved context does not support an answer.
