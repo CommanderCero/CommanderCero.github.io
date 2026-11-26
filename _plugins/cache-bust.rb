@@ -13,8 +13,10 @@ module Jekyll
                 self.directory = directory
             end
 
-            def digest!
-                [file_name, '?', Digest::MD5.hexdigest(file_contents)].join
+            # build_id is mixed in because PurgeCSS rewrites the CSS after the
+            # build, so source contents alone do not reflect the deployed file.
+            def digest!(build_id)
+                [file_name, '?', Digest::MD5.hexdigest(file_contents + build_id)].join
             end
 
             private
@@ -39,11 +41,17 @@ module Jekyll
         end
 
         def bust_file_cache(file_name)
-            CacheDigester.new(file_name: file_name, directory: nil).digest!
+            CacheDigester.new(file_name: file_name, directory: nil).digest!(build_id)
         end
 
         def bust_css_cache(file_name)
-            CacheDigester.new(file_name: file_name, directory: 'assets/_sass').digest!
+            CacheDigester.new(file_name: file_name, directory: '_sass').digest!(build_id)
+        end
+
+        private
+
+        def build_id
+            @context.registers[:site].time.to_i.to_s
         end
     end
 end
