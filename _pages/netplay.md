@@ -36,7 +36,35 @@ toc:
 
 description:
 
+# Buttons under the title (rendered by _layouts/distill.liquid; icons are Font Awesome 4.7 classes).
+links:
+  - name: ArXiv
+    url: https://arxiv.org/abs/2403.00690
+    icon: fa-file-text-o
+  - name: Conference Paper
+    url: https://ieeexplore.ieee.org/document/10645630
+    icon: fa-file-text-o
+  - name: GitHub
+    url: https://github.com/CommanderCero/NetPlay
+    icon: fa-github
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/dominik-jeurissen/
+    icon: fa-linkedin
+
 _styles: >
+  /* Byline: let the author and affiliation columns size to their content
+     (5 authors with long affiliations). Previously patched inside
+     assets/js/distillpub/*.v2.js. */
+  @media (min-width: 768px) {
+    d-byline .byline {
+      grid-template-columns: auto auto 1fr 1fr;
+    }
+  }
+
+  d-byline .authors-affiliations {
+    grid-template-columns: auto 1fr;
+  }
+
   figure {
     margin: 0 0 0 0;
   }
