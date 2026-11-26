@@ -20,6 +20,9 @@ Strategy games have steep learning curves. Static onboarding is expensive to kee
 
 An on-device game assistant for the turn-based part of *Total War: Pharaoh*. It reads game state directly from the engine, draws on developer-authored documentation and game data, and runs locally next to the game to keep query costs low.
 
+{% include figure.liquid loading="eager" path="assets/img/projects/total-war-assistant-architecture.png" alt="Architecture diagram: offline, the Total War database is preprocessed into RAG documents indexed for semantic, lexical and graph-expanded retrieval; online, an agent loop answers the user's query by calling a knowledge-retrieval tool and a game-state retrieval tool." class="img-fluid rounded z-depth-1" zoomable=true %}
+<div class="caption">Architecture of the on-device gaming assistant. Offline, the game database is turned into retrieval documents; online, the agent loop answers a query using knowledge and game-state retrieval tools.</div>
+
 - **Agent loop:** a small on-device LLM (Qwen3-8B, Q4_K_M quantisation) plans tool calls, reads the results and refines its answer until it is done or hits an iteration bound. It is told to refuse when the retrieved context does not support an answer.
 - **Knowledge retrieval:** the game's relational database is denormalised into self-contained natural-language documents and chunked at section boundaries. Retrieval is hybrid (BM25 + semantic embeddings) with one-hop knowledge-graph expansion and cross-encoder reranking.
 - **Game-state retrieval:** game state is exposed as a key-value dictionary (e.g. economy, settlements, enemy armies). The agent sees the keys and descriptions and requests only what it needs, keeping the prompt within its token budget.
@@ -31,3 +34,7 @@ An on-device game assistant for the turn-based part of *Total War: Pharaoh*. It 
 - The full system scored highest across the 212 game-assistance questions (3.42 vs 3.32 for the best ablation), with the largest gain on multi-turn conversations (3.74 vs 3.44).
 - Game-state questions were the hardest for every configuration.
 - Stronger retrieval made refusals worse: the full system had the lowest guardrail score, because plausible but irrelevant context encourages confident wrong answers.
+
+### Discussion
+
+Careful preprocessing and retrieval turned out to be critical for answer quality, and the categories about static game knowledge, where most of the effort went, scored highest. The prototype still could not answer every question reliably: the guardrail results show the model is prone to hallucinate when given plausible but irrelevant context, so retrieval precision or robustness to misleading context needs to improve. Game-state questions call for better game-state retrieval, for example dynamic retrieval over the game state and closer alignment between the current state and the relevant game knowledge. Future directions in the paper include long-term memory of game progress and conversation history, larger on-device models within the same VRAM budget, and testing how well the design carries over to other game genres.
